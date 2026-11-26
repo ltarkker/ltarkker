@@ -8,17 +8,16 @@
 
 ```yaml
 name: Gonçalo L. Fernandes
-located_in: Porto, Portugal
-job: AI/ML Developer @ COSMOS-OMNI
+located_in: Porto, PT
+job: AI/ML Engineer @ COSMOS
 fields_of_work:
-  - Azure AI & Cloud Architecture
-  - MLOps & Pipeline Automation
-  - OCR & Intelligent Document Processing
-  - Computer Vision & Deep Learning
-  - GenAI & NLP
+  - Microsoft Foundry
+  - MLOps & LLMOps
+  - OCR & IDP
+  - CV & CNN
 currently_building:
-  - Multi-Model Invoice Processing (24 AI models)
-  - SkyVision Auditor (Drone-Based Warehouse Auditing)
+  - Multi-Model Invoice Processing
+  - Drone-Based Warehouse Auditing
 fun_fact: "Production AI since age 20"
 ```
 
@@ -45,24 +44,6 @@ fun_fact: "Production AI since age 20"
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="40"/>
 </p>
-
-<br/>
-
-<div align="center">
-
-AI/ML Engineer at **COSMOS-OMNI**, building production AI systems on Azure<br/>
-for B2B clients in **Portugal and Spain**, forward-deployed with each client.
-
-**OCR · IDP** — invoice classification and extraction pipelines,<br/>
-using Azure AI Document Intelligence, Azure AI Foundry and GPT-4.1, ~115 suppliers, 200+ documents a day.
-
-**Computer Vision** — Ultralytics YOLO detection models for drone-based warehouse auditing,<br/>
-trained on real client imagery and integrated with the client's WMS, 4 classes, ~12,000 annotations.
-
-**MLOps · LLMOps** — separate TEST and PROD environments, every change validated on real documents<br/>
-before release, extraction cost tracked per page.
-
-</div>
 
 <br/>
 
