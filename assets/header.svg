@@ -69,8 +69,8 @@
 
   <text x="600" y="62" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="700" fill="white" text-anchor="middle" letter-spacing="2" filter="url(#textShadow)">Gonçalo L. Fernandes</text>
   <text font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" text-anchor="middle" letter-spacing="2" y="92" filter="url(#labelShadow)">
-    <tspan x="555" fill="#e0e4ec">AI/ML Developer @</tspan>
-    <tspan dx="6" fill="#00cec9" font-weight="700" letter-spacing="3">COSMOS-OMNI</tspan>
+    <tspan x="555" fill="#e0e4ec">AI/ML Engineer @</tspan>
+    <tspan dx="6" fill="#00cec9" font-weight="700" letter-spacing="3">COSMOS</tspan>
   </text>
   <line x1="450" y1="110" x2="750" y2="110" stroke="url(#shimmer)" stroke-width="0.6" opacity="0.35"/>
 
@@ -175,5 +175,5 @@
     <circle r="3" fill="#39ff14" opacity="0.9" filter="url(#softGlow)"/>
     <text y="-10" font-family="'JetBrains Mono','Courier New',monospace" font-size="12" fill="#39ff14" text-anchor="middle" font-weight="600" filter="url(#labelShadow)">OpenAPI</text>
   </g>
-  <text x="600" y="408" font-family="'Segoe UI','Helvetica Neue',sans-serif" font-size="10" fill="#d0d4dc" text-anchor="middle" letter-spacing="4" opacity="0.7" filter="url(#labelShadow)">BUILDING INTELLIGENT SYSTEMS ON AZURE CLOUD</text>
+  <text x="600" y="408" font-family="'Segoe UI','Helvetica Neue',sans-serif" font-size="10" fill="#d0d4dc" text-anchor="middle" letter-spacing="4" opacity="0.7" filter="url(#labelShadow)">BUILDING INTELLIGENT SYSTEMS</text>
 </svg>
